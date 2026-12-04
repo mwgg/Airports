@@ -330911,11 +330911,11 @@
         "lon": 139.488998413,
         "tz": "Australia/Brisbane"
     },
-    "YBMC": {
-        "icao": "YBMC",
+    "YBSU": {
+        "icao": "YBSU",
         "iata": "MCY",
         "name": "Sunshine Coast Airport",
-        "city": "Maroochydore",
+        "city": "Marcoola",
         "state": "Queensland",
         "country": "AU",
         "elevation": 15,
@@ -335051,6 +335051,18 @@
         "lon": 132.7169952393,
         "tz": "Australia/Adelaide"
     },
+    "YEWA": {
+        "icao": "YEWA",
+        "iata": "WHB",
+        "name": "Eliwana Airport",
+        "city": "Kartajirri",
+        "state": "Western Australia",
+        "country": "AU",
+        "elevation": 1576,
+        "lat": -22.4283333333,
+        "lon": 116.8866666667,
+        "tz": "Australia/Perth"
+    },
     "YEXM": {
         "icao": "YEXM",
         "iata": "EXM",
@@ -336839,6 +336851,18 @@
         "lon": 118.8669967651,
         "tz": "Australia/Perth"
     },
+    "YIBO": {
+        "icao": "YIBO",
+        "iata": "IBM",
+        "name": "Iron Bridge Airport",
+        "city": "Marble Bar",
+        "state": "Western Australia",
+        "country": "AU",
+        "elevation": 666,
+        "lat": -21.29,
+        "lon": 118.8816666667,
+        "tz": "Australia/Perth"
+    },
     "YIDK": {
         "icao": "YIDK",
         "iata": "IDK",
@@ -337930,6 +337954,18 @@
         "lat": -15.3189001083,
         "lon": 143.9550018311,
         "tz": "Australia/Brisbane"
+    },
+    "YKLC": {
+        "icao": "YKLC",
+        "iata": "KCI",
+        "name": "Koolan Island Airport",
+        "city": "Kimbolton",
+        "state": "Western Australia",
+        "country": "AU",
+        "elevation": 540,
+        "lat": -16.1266666667,
+        "lon": 123.735,
+        "tz": "Australia/Perth"
     },
     "YKLE": {
         "icao": "YKLE",
@@ -344435,6 +344471,18 @@
         "lon": 149.1950073242,
         "tz": "Australia/Sydney"
     },
+    "YSCD": {
+        "icao": "YSCD",
+        "iata": "WCD",
+        "name": "Carosue Dam Airport",
+        "city": "Kalgoorlie",
+        "state": "Western Australia",
+        "country": "AU",
+        "elevation": 1291,
+        "lat": -30.1733333333,
+        "lon": 122.3216666667,
+        "tz": "Australia/Perth"
+    },
     "YSCH": {
         "icao": "YSCH",
         "iata": "CFS",
@@ -347037,6 +347085,18 @@
         "elevation": 0,
         "lat": -19.2833003998,
         "lon": 125.4169998169,
+        "tz": "Australia/Perth"
+    },
+    "YWGA": {
+        "icao": "YWGA",
+        "iata": "GYB",
+        "name": "Wodgina Airport",
+        "city": "Marble Bar",
+        "state": "Western Australia",
+        "country": "AU",
+        "elevation": 410,
+        "lat": -21.0358333333,
+        "lon": 118.6436111111,
         "tz": "Australia/Perth"
     },
     "YWGN": {
