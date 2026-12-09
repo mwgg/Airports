@@ -313295,6 +313295,18 @@
         "lon": 86.4253005981,
         "tz": "Asia/Kolkata"
     },
+    "VEDG": {
+        "icao": "VEDG",
+        "iata": "RDP",
+        "name": "Kazi Nazrul Islam Airport",
+        "city": "Durgapur",
+        "state": "West-Bengal",
+        "country": "IN",
+        "elevation": 302,
+        "lat": 23.62139,
+        "lon": 87.24333,
+        "tz": "Asia/Kolkata"
+    },
     "VEDH": {
         "icao": "VEDH",
         "iata": "DBR",
