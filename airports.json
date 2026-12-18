@@ -314881,9 +314881,9 @@
     },
     "VIHX": {
         "icao": "VIHX",
-        "iata": "",
-        "name": "Halwara Air Force Station",
-        "city": "",
+        "iata": "HWR",
+        "name": "Halwara Airport",
+        "city": "Ludhiana",
         "state": "Punjab",
         "country": "IN",
         "elevation": 790,
