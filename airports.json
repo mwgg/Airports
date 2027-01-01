@@ -10521,7 +10521,7 @@
         "elevation": 590,
         "lat": 47.2025,
         "lon": -67.991667,
-        "tz": "America/Moncton"
+        "tz": "America/New_York"
     },
     "17MO": {
         "icao": "17MO",
@@ -72957,7 +72957,7 @@
         "elevation": 1100,
         "lat": 49.0372009277,
         "lon": -119.488998413,
-        "tz": "America/Los_Angeles"
+        "tz": "America/Vancouver"
     },
     "CBBC": {
         "icao": "CBBC",
@@ -73161,7 +73161,7 @@
         "elevation": 1896,
         "lat": 49.0099983215,
         "lon": -118.7900009155,
-        "tz": "America/Los_Angeles"
+        "tz": "America/Vancouver"
     },
     "CBN9": {
         "icao": "CBN9",
@@ -78333,7 +78333,7 @@
         "elevation": 1900,
         "lat": 49.038898468,
         "lon": -102.9759979248,
-        "tz": "America/Chicago"
+        "tz": "America/Regina"
     },
     "CKK5": {
         "icao": "CKK5",
@@ -87165,7 +87165,7 @@
         "elevation": 195,
         "lat": 49.0252990723,
         "lon": -122.361000061,
-        "tz": "America/Los_Angeles"
+        "tz": "America/Vancouver"
     },
     "CYXY": {
         "icao": "CYXY",
@@ -87765,7 +87765,7 @@
         "elevation": 1720,
         "lat": 49.0155982971,
         "lon": -118.4309997559,
-        "tz": "America/Los_Angeles"
+        "tz": "America/Vancouver"
     },
     "CZGI": {
         "icao": "CZGI",
@@ -88845,7 +88845,7 @@
         "elevation": 531,
         "lat": 11.0329999924,
         "lon": 0.9829999804,
-        "tz": "Africa/Ouagadougou"
+        "tz": "Africa/Porto-Novo"
     },
     "DBBP": {
         "icao": "DBBP",
@@ -122817,7 +122817,7 @@
         "elevation": 1509,
         "lat": 2.170984,
         "lon": 21.497129,
-        "tz": "Africa/Lubumbashi"
+        "tz": "Africa/Kinshasa"
     },
     "FZGB": {
         "icao": "FZGB",
@@ -124041,7 +124041,7 @@
         "elevation": 3378,
         "lat": -10.7170000076,
         "lon": 22.3500003815,
-        "tz": "Africa/Luanda"
+        "tz": "Africa/Lubumbashi"
     },
     "FZSJ": {
         "icao": "FZSJ",
@@ -126165,7 +126165,7 @@
         "elevation": 156,
         "lat": 35.279800415,
         "lon": -2.9562599659,
-        "tz": "Africa/Casablanca"
+        "tz": "Africa/Ceuta"
     },
     "GFBN": {
         "icao": "GFBN",
@@ -130761,7 +130761,7 @@
         "elevation": 2000,
         "lat": 7.178563118,
         "lon": 34.0973587036,
-        "tz": "Africa/Addis_Ababa"
+        "tz": "Africa/Juba"
     },
     "HSPI": {
         "icao": "HSPI",
@@ -131229,7 +131229,7 @@
         "elevation": 1667,
         "lat": -11.116399765,
         "lon": 34.6521987915,
-        "tz": "Africa/Blantyre"
+        "tz": "Africa/Dar_es_Salaam"
     },
     "HTLM": {
         "icao": "HTLM",
@@ -156885,7 +156885,7 @@
         "elevation": 45,
         "lat": 44.9100990295,
         "lon": -67.0127029419,
-        "tz": "America/Moncton"
+        "tz": "America/New_York"
     },
     "KEQA": {
         "icao": "KEQA",
@@ -162057,7 +162057,7 @@
         "elevation": 489,
         "lat": 46.1231002808,
         "lon": -67.792098999,
-        "tz": "America/Moncton"
+        "tz": "America/New_York"
     },
     "KHUM": {
         "icao": "KHUM",
@@ -196341,7 +196341,7 @@
         "elevation": 288,
         "lat": 29.723694,
         "lon": 35.011417,
-        "tz": "Asia/Amman"
+        "tz": "Asia/Jerusalem"
     },
     "LLES": {
         "icao": "LLES",
@@ -196377,7 +196377,7 @@
         "elevation": -164,
         "lat": 30.6217002869,
         "lon": 35.2033004761,
-        "tz": "Asia/Amman"
+        "tz": "Asia/Jerusalem"
     },
     "LLFK": {
         "icao": "LLFK",
@@ -196497,7 +196497,7 @@
         "elevation": -1266,
         "lat": 31.3281993866,
         "lon": 35.3885993958,
-        "tz": "Asia/Amman"
+        "tz": "Asia/Jerusalem"
     },
     "LLNV": {
         "icao": "LLNV",
@@ -202269,7 +202269,7 @@
         "elevation": 69,
         "lat": 19.5636005402,
         "lon": -71.6808013916,
-        "tz": "America/Port-au-Prince"
+        "tz": "America/Santo_Domingo"
     },
     "MDER": {
         "icao": "MDER",
@@ -209613,7 +209613,7 @@
         "elevation": 56,
         "lat": 9.5433301926,
         "lon": -82.7338027954,
-        "tz": "America/Costa_Rica"
+        "tz": "America/Panama"
     },
     "MP03": {
         "icao": "MP03",
@@ -209721,7 +209721,7 @@
         "elevation": 20,
         "lat": 9.5161399841,
         "lon": -82.5954971313,
-        "tz": "America/Costa_Rica"
+        "tz": "America/Panama"
     },
     "MPBO": {
         "icao": "MPBO",
@@ -225693,7 +225693,7 @@
         "elevation": 5250,
         "lat": 38.461101532,
         "lon": 70.8824996948,
-        "tz": "Asia/Dushanbe"
+        "tz": "Asia/Kabul"
     },
     "OAFR": {
         "icao": "OAFR",
@@ -225729,7 +225729,7 @@
         "elevation": 3593,
         "lat": 37.8829994202,
         "lon": 70.2170028687,
-        "tz": "Asia/Dushanbe"
+        "tz": "Asia/Kabul"
     },
     "OAHR": {
         "icao": "OAHR",
@@ -247413,7 +247413,7 @@
         "elevation": 2156,
         "lat": -22.5496006012,
         "lon": -55.7025985718,
-        "tz": "America/Asuncion"
+        "tz": "America/Campo_Grande"
     },
     "SBPR": {
         "icao": "SBPR",
@@ -247761,7 +247761,7 @@
         "elevation": 279,
         "lat": -4.2556700706,
         "lon": -69.935798645,
-        "tz": "America/Bogota"
+        "tz": "America/Eirunepe"
     },
     "SBTU": {
         "icao": "SBTU",
@@ -247905,7 +247905,7 @@
         "elevation": 345,
         "lat": 0.6075000167,
         "lon": -69.185798645,
-        "tz": "America/Bogota"
+        "tz": "America/Manaus"
     },
     "SBYS": {
         "icao": "SBYS",
@@ -249009,7 +249009,7 @@
         "elevation": 1116,
         "lat": -47.115556,
         "lon": -72.480278,
-        "tz": "America/Santiago"
+        "tz": "America/Coyhaique"
     },
     "SCAM": {
         "icao": "SCAM",
@@ -249081,7 +249081,7 @@
         "elevation": 167,
         "lat": -18.3484992981,
         "lon": -70.3386993408,
-        "tz": "America/Lima"
+        "tz": "America/Santiago"
     },
     "SCAS": {
         "icao": "SCAS",
@@ -249093,7 +249093,7 @@
         "elevation": 30,
         "lat": -45.3992004395,
         "lon": -72.6703033447,
-        "tz": "America/Santiago"
+        "tz": "America/Coyhaique"
     },
     "SCAT": {
         "icao": "SCAT",
@@ -249165,7 +249165,7 @@
         "elevation": 1722,
         "lat": -45.9160995483,
         "lon": -71.6894989014,
-        "tz": "America/Santiago"
+        "tz": "America/Coyhaique"
     },
     "SCBB": {
         "icao": "SCBB",
@@ -249189,7 +249189,7 @@
         "elevation": 750,
         "lat": -44.2311096191,
         "lon": -71.8641662598,
-        "tz": "America/Santiago"
+        "tz": "America/Coyhaique"
     },
     "SCBD": {
         "icao": "SCBD",
@@ -249273,7 +249273,7 @@
         "elevation": 540,
         "lat": -47.3919448853,
         "lon": -72.3174972534,
-        "tz": "America/Santiago"
+        "tz": "America/Coyhaique"
     },
     "SCBS": {
         "icao": "SCBS",
@@ -249357,7 +249357,7 @@
         "elevation": 1070,
         "lat": -46.5833015442,
         "lon": -71.6874008179,
-        "tz": "America/Santiago"
+        "tz": "America/Coyhaique"
     },
     "SCCE": {
         "icao": "SCCE",
@@ -249501,7 +249501,7 @@
         "elevation": 4,
         "lat": -47.787776947,
         "lon": -73.5202789307,
-        "tz": "America/Santiago"
+        "tz": "America/Coyhaique"
     },
     "SCCS": {
         "icao": "SCCS",
@@ -249561,7 +249561,7 @@
         "elevation": 1020,
         "lat": -45.5942001343,
         "lon": -72.1061019897,
-        "tz": "America/Santiago"
+        "tz": "America/Coyhaique"
     },
     "SCDA": {
         "icao": "SCDA",
@@ -249693,7 +249693,7 @@
         "elevation": 1640,
         "lat": -47.1841659546,
         "lon": -71.9761123657,
-        "tz": "America/Santiago"
+        "tz": "America/Coyhaique"
     },
     "SCEC": {
         "icao": "SCEC",
@@ -249837,7 +249837,7 @@
         "elevation": 59,
         "lat": -46.353611,
         "lon": -73.327778,
-        "tz": "America/Santiago"
+        "tz": "America/Coyhaique"
     },
     "SCEY": {
         "icao": "SCEY",
@@ -249849,7 +249849,7 @@
         "elevation": 1550,
         "lat": -48.2014517431,
         "lon": -72.3275899887,
-        "tz": "America/Argentina/Rio_Gallegos"
+        "tz": "America/Coyhaique"
     },
     "SCFA": {
         "icao": "SCFA",
@@ -249873,7 +249873,7 @@
         "elevation": 693,
         "lat": -46.551109314,
         "lon": -72.2180557251,
-        "tz": "America/Santiago"
+        "tz": "America/Coyhaique"
     },
     "SCFF": {
         "icao": "SCFF",
@@ -250305,7 +250305,7 @@
         "elevation": 721,
         "lat": -46.7936096191,
         "lon": -72.7952804565,
-        "tz": "America/Santiago"
+        "tz": "America/Coyhaique"
     },
     "SCHK": {
         "icao": "SCHK",
@@ -250389,7 +250389,7 @@
         "elevation": 643,
         "lat": -47.2438011169,
         "lon": -72.5884017944,
-        "tz": "America/Santiago"
+        "tz": "America/Coyhaique"
     },
     "SCHT": {
         "icao": "SCHT",
@@ -250509,7 +250509,7 @@
         "elevation": 115,
         "lat": -45.1477775574,
         "lon": -73.5086135864,
-        "tz": "America/Santiago"
+        "tz": "America/Coyhaique"
     },
     "SCII": {
         "icao": "SCII",
@@ -250521,7 +250521,7 @@
         "elevation": 820,
         "lat": -46.2858314514,
         "lon": -71.9477767944,
-        "tz": "America/Santiago"
+        "tz": "America/Coyhaique"
     },
     "SCIK": {
         "icao": "SCIK",
@@ -250569,7 +250569,7 @@
         "elevation": 1970,
         "lat": -48.9335784912,
         "lon": -72.7996139526,
-        "tz": "America/Argentina/Rio_Gallegos"
+        "tz": "America/Coyhaique"
     },
     "SCIP": {
         "icao": "SCIP",
@@ -250953,7 +250953,7 @@
         "elevation": 120,
         "lat": -43.975276947,
         "lon": -72.4130554199,
-        "tz": "America/Santiago"
+        "tz": "America/Coyhaique"
     },
     "SCLK": {
         "icao": "SCLK",
@@ -251013,7 +251013,7 @@
         "elevation": 705,
         "lat": -46.7655563354,
         "lon": -72.8183364868,
-        "tz": "America/Santiago"
+        "tz": "America/Coyhaique"
     },
     "SCLP": {
         "icao": "SCLP",
@@ -251109,7 +251109,7 @@
         "elevation": 10,
         "lat": -43.7863883972,
         "lon": -72.9502792358,
-        "tz": "America/Santiago"
+        "tz": "America/Coyhaique"
     },
     "SCMC": {
         "icao": "SCMC",
@@ -251121,7 +251121,7 @@
         "elevation": 950,
         "lat": -46.7455558777,
         "lon": -72.5261077881,
-        "tz": "America/Santiago"
+        "tz": "America/Coyhaique"
     },
     "SCME": {
         "icao": "SCME",
@@ -251193,7 +251193,7 @@
         "elevation": 35,
         "lat": -43.8950004578,
         "lon": -73.7388916016,
-        "tz": "America/Santiago"
+        "tz": "America/Coyhaique"
     },
     "SCML": {
         "icao": "SCML",
@@ -251325,7 +251325,7 @@
         "elevation": 262,
         "lat": -47.4730567932,
         "lon": -72.9519424438,
-        "tz": "America/Santiago"
+        "tz": "America/Coyhaique"
     },
     "SCNE": {
         "icao": "SCNE",
@@ -251517,7 +251517,7 @@
         "elevation": 898,
         "lat": -48.4692115784,
         "lon": -72.5643157959,
-        "tz": "America/Santiago"
+        "tz": "America/Coyhaique"
     },
     "SCOI": {
         "icao": "SCOI",
@@ -251577,7 +251577,7 @@
         "elevation": 20,
         "lat": -44.0975,
         "lon": -73.096944,
-        "tz": "America/Santiago"
+        "tz": "America/Coyhaique"
     },
     "SCOP": {
         "icao": "SCOP",
@@ -251721,7 +251721,7 @@
         "elevation": 43,
         "lat": -44.3856010437,
         "lon": -72.5942001343,
-        "tz": "America/Santiago"
+        "tz": "America/Coyhaique"
     },
     "SCPI": {
         "icao": "SCPI",
@@ -251745,7 +251745,7 @@
         "elevation": 45,
         "lat": -44.7458343506,
         "lon": -72.700553894,
-        "tz": "America/Santiago"
+        "tz": "America/Coyhaique"
     },
     "SCPL": {
         "icao": "SCPL",
@@ -252009,7 +252009,7 @@
         "elevation": 46,
         "lat": -45.580556,
         "lon": -73.225556,
-        "tz": "America/Santiago"
+        "tz": "America/Coyhaique"
     },
     "SCQR": {
         "icao": "SCQR",
@@ -252093,7 +252093,7 @@
         "elevation": 37,
         "lat": -47.9858322144,
         "lon": -73.138885498,
-        "tz": "America/Santiago"
+        "tz": "America/Coyhaique"
     },
     "SCRC": {
         "icao": "SCRC",
@@ -252105,7 +252105,7 @@
         "elevation": 1640,
         "lat": -44.6263885498,
         "lon": -71.638885498,
-        "tz": "America/Santiago"
+        "tz": "America/Coyhaique"
     },
     "SCRD": {
         "icao": "SCRD",
@@ -252129,7 +252129,7 @@
         "elevation": 2150,
         "lat": -44.5,
         "lon": -71.3216629028,
-        "tz": "America/Santiago"
+        "tz": "America/Coyhaique"
     },
     "SCRF": {
         "icao": "SCRF",
@@ -252141,7 +252141,7 @@
         "elevation": 20,
         "lat": -46.6388893127,
         "lon": -73.8499984741,
-        "tz": "America/Santiago"
+        "tz": "America/Coyhaique"
     },
     "SCRG": {
         "icao": "SCRG",
@@ -252297,7 +252297,7 @@
         "elevation": 600,
         "lat": -46.4533348083,
         "lon": -72.688331604,
-        "tz": "America/Santiago"
+        "tz": "America/Coyhaique"
     },
     "SCRV": {
         "icao": "SCRV",
@@ -252585,7 +252585,7 @@
         "elevation": 680,
         "lat": -46.5999984741,
         "lon": -72.6166687012,
-        "tz": "America/Santiago"
+        "tz": "America/Coyhaique"
     },
     "SCTA": {
         "icao": "SCTA",
@@ -252717,7 +252717,7 @@
         "elevation": 197,
         "lat": -48.2277793884,
         "lon": -73.2977752686,
-        "tz": "America/Santiago"
+        "tz": "America/Coyhaique"
     },
     "SCTQ": {
         "icao": "SCTQ",
@@ -252945,7 +252945,7 @@
         "elevation": 1020,
         "lat": -44.2708320618,
         "lon": -71.9166641235,
-        "tz": "America/Santiago"
+        "tz": "America/Coyhaique"
     },
     "SCVF": {
         "icao": "SCVF",
@@ -253089,7 +253089,7 @@
         "elevation": 56,
         "lat": -47.6772232056,
         "lon": -73.067779541,
-        "tz": "America/Santiago"
+        "tz": "America/Coyhaique"
     },
     "SCVT": {
         "icao": "SCVT",
@@ -254217,7 +254217,7 @@
         "elevation": 335,
         "lat": -3.4679295077,
         "lon": -68.9204120636,
-        "tz": "America/Manaus"
+        "tz": "America/Eirunepe"
     },
     "SDCL": {
         "icao": "SDCL",
@@ -257289,7 +257289,7 @@
         "elevation": 463,
         "lat": -22.2255554199,
         "lon": -57.1547203064,
-        "tz": "America/Asuncion"
+        "tz": "America/Campo_Grande"
     },
     "SDXT": {
         "icao": "SDXT",
@@ -263037,7 +263037,7 @@
         "elevation": 1500,
         "lat": -23.8472213745,
         "lon": -55.4358329773,
-        "tz": "America/Asuncion"
+        "tz": "America/Campo_Grande"
     },
     "SIXV": {
         "icao": "SIXV",
@@ -270381,7 +270381,7 @@
         "elevation": 1249,
         "lat": -22.7733001709,
         "lon": -64.3128967285,
-        "tz": "America/Argentina/Salta"
+        "tz": "America/La_Paz"
     },
     "SLBN": {
         "icao": "SLBN",
@@ -272721,7 +272721,7 @@
         "elevation": 68,
         "lat": 5.2501502037,
         "lon": -57.1738014221,
-        "tz": "America/Guyana"
+        "tz": "America/Paramaribo"
     },
     "SMZO": {
         "icao": "SMZO",
@@ -278949,7 +278949,7 @@
         "elevation": 1299,
         "lat": -23.9769439697,
         "lon": -55.3652763367,
-        "tz": "America/Asuncion"
+        "tz": "America/Campo_Grande"
     },
     "SNVZ": {
         "icao": "SNVZ",
@@ -280761,7 +280761,7 @@
         "elevation": 917,
         "lat": -10.9790000916,
         "lon": -69.5594024658,
-        "tz": "America/La_Paz"
+        "tz": "America/Lima"
     },
     "SPIP": {
         "icao": "SPIP",
@@ -284853,7 +284853,7 @@
         "elevation": 1788,
         "lat": -22.2436103821,
         "lon": -55.9316673279,
-        "tz": "America/Asuncion"
+        "tz": "America/Campo_Grande"
     },
     "SSLN": {
         "icao": "SSLN",
@@ -285837,7 +285837,7 @@
         "elevation": 260,
         "lat": -21.7096004486,
         "lon": -57.8801994324,
-        "tz": "America/Asuncion"
+        "tz": "America/Campo_Grande"
     },
     "SSPN": {
         "icao": "SSPN",
@@ -286005,7 +286005,7 @@
         "elevation": 1263,
         "lat": -23.8141002655,
         "lon": -54.6987991333,
-        "tz": "America/Asuncion"
+        "tz": "America/Campo_Grande"
     },
     "SSQI": {
         "icao": "SSQI",
@@ -288585,7 +288585,7 @@
         "elevation": 301,
         "lat": 4.0510401726,
         "lon": -67.6996994019,
-        "tz": "America/Bogota"
+        "tz": "America/Caracas"
     },
     "SVAU": {
         "icao": "SVAU",
@@ -290433,7 +290433,7 @@
         "elevation": 296,
         "lat": 6.1666669846,
         "lon": -69.1666641235,
-        "tz": "America/Bogota"
+        "tz": "America/Caracas"
     },
     "SVLL": {
         "icao": "SVLL",
@@ -291273,7 +291273,7 @@
         "elevation": 245,
         "lat": 5.619989872,
         "lon": -67.6061019897,
-        "tz": "America/Bogota"
+        "tz": "America/Caracas"
     },
     "SVPB": {
         "icao": "SVPB",
@@ -292077,7 +292077,7 @@
         "elevation": 1312,
         "lat": 7.8408298492,
         "lon": -72.4396972656,
-        "tz": "America/Bogota"
+        "tz": "America/Caracas"
     },
     "SVSB": {
         "icao": "SVSB",
@@ -292101,7 +292101,7 @@
         "elevation": 367,
         "lat": 1.9166669846,
         "lon": -67.0500030518,
-        "tz": "America/Bogota"
+        "tz": "America/Caracas"
     },
     "SVSD": {
         "icao": "SVSD",
@@ -294825,7 +294825,7 @@
         "elevation": 131,
         "lat": -2.9390699863,
         "lon": -69.6940002441,
-        "tz": "America/Bogota"
+        "tz": "America/Manaus"
     },
     "SWIJ": {
         "icao": "SWIJ",
@@ -295149,7 +295149,7 @@
         "elevation": 257,
         "lat": -1.4039299488,
         "lon": -69.4237976074,
-        "tz": "America/Bogota"
+        "tz": "America/Manaus"
     },
     "SWJQ": {
         "icao": "SWJQ",
@@ -306477,7 +306477,7 @@
         "elevation": 383,
         "lat": 48.6343002319,
         "lon": 22.2633991241,
-        "tz": "Europe/Bratislava"
+        "tz": "Europe/Kyiv"
     },
     "UKOH": {
         "icao": "UKOH",
@@ -313497,7 +313497,7 @@
         "elevation": 79,
         "lat": 24.3082008362,
         "lon": 92.0072021484,
-        "tz": "Asia/Dhaka"
+        "tz": "Asia/Kolkata"
     },
     "VEKU": {
         "icao": "VEKU",
@@ -313521,7 +313521,7 @@
         "elevation": 95,
         "lat": 24.0618991852,
         "lon": 91.6038970947,
-        "tz": "Asia/Dhaka"
+        "tz": "Asia/Kolkata"
     },
     "VELP": {
         "icao": "VELP",
@@ -313713,7 +313713,7 @@
         "elevation": 259,
         "lat": 26.996389,
         "lon": 84.820556,
-        "tz": "Asia/Kathmandu"
+        "tz": "Asia/Kolkata"
     },
     "VERU": {
         "icao": "VERU",
